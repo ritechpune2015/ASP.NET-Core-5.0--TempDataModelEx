@@ -1,0 +1,28 @@
+﻿@model TempDataModelEx.Models.Product
+<!DOCTYPE html>
+    <html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+       <h2>Product Info </h2>
+       <table>
+           <thead>
+               <tr>
+                   <th> Product ID</th>
+                   <th> Product Name </th>
+                   <th> Mfg Name </th>
+                   <th> Price</th>
+               </tr>
+           </thead>
+           <tbody>
+             <tr>
+                 <td>@Model.ProductID</td>
+                 <td>@Model.ProductName</td>
+                 <td>@Model.MfgName</td>
+                 <td>@Model.Price</td>
+             </tr> 
+           </tbody>
+       </table>
+    </body>
+    </html>
